@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raya Auto Order Form</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS -->
+  <style>
+    /* Internal CSS: overrides external */
+    form {
+      background-color: #f8f8f8;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      max-width: 600px;
+    }
+
+    #submit-btn {
+      background-color: darkblue;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+    }
+
+    #submit-btn:hover {
+      background-color: navy;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Raya Auto Order Form</h1>
+
+  <form>
+    <!-- Personal Information -->
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" placeholder="Enter first name" required><br><br>
+
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" placeholder="Enter last name" required><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="example@mail.com" required><br><br>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="+966-555-555-555" required><br><br>
+
+    <!-- Vehicle Information -->
+    <label for="make">Make:</label>
+    <input type="text" id="make" name="make" placeholder="Toyota, Ford, etc."><br><br>
+
+    <label for="model">Model:</label>
+    <input type="text" id="model" name="model" placeholder="Camry, Mustang, etc."><br><br>
+
+    <label for="year">Year:</label>
+    <input type="number" id="year" name="year" min="1990" max="2030" value="2025"><br><br>
+
+    <!-- Order Details -->
+    <label for="date">Date:</label>
+    <input type="date" id="date" name="date"><br><br>
+
+    <label for="part">Spare Part:</label>
+    <input type="text" id="part" name="part" placeholder="Brake pad, filter, etc."><br><br>
+
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" name="quantity" min="1" max="100" value="1"><br><br>
+
+    <label for="comment">Comment:</label><br>
+    <textarea id="comment" name="comment" rows="4" cols="50" placeholder="Additional details..."></textarea><br><br>
+
+    <!-- Flexbox example -->
+    <div class="flex-container">
+      <div class="box">Fast Delivery</div>
+      <div class="box">Best Price</div>
+      <div class="box">Quality Parts</div>
+    </div><br>
+
+    <!-- Float + clear example -->
+    <div class="float-container">
+      <div class="float-box">Support 24/7</div>
+      <div class="float-box">Warranty Included</div>
+      <div style="clear: both;"></div>
+    </div><br>
+
+    <!-- Submit Button -->
+    <button type="submit" id="submit-btn">Submit Order</button>
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+/* External CSS: lowest priority */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Element selector */
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Input styling (Box model applied) */
+input, textarea {
+  width: 100%;
+  padding: 8px;          /* padding */
+  margin-bottom: 15px;   /* margin */
+  border: 1px solid #ccc;/* border */
+  border-radius: 4px;
+  box-sizing: border-box; /* ensures padding fits inside width */
+}
+
+/* Flexbox layout */
+.flex-container {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  flex: 1;
+  padding: 15px;
+  background: lightblue;
+  text-align: center;
+  border: 1px solid blue;
+}
+
+/* Float layout */
+.float-container {
+  margin: 10px 0;
+}
+
+.float-box {
+  width: 45%;
+  float: left;
+  margin: 5px;
+  padding: 15px;
+  background: lightgreen;
+  border: 1px solid green;
+}
